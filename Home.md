@@ -1,9 +1,16 @@
 ### Welcome to the March wiki!
 
-DJI -- IOT
-
-[[Chapter1 Get Started]]
+## [[Get Started]]
 * [[Prerequisites]]
 * [[Installation]]
 
-[[Chapter2 Hello World]]
+## [[Hello World]]
+
+## [[Get to know DNN]]
+
+## [[CNN for Image Processing]]
+
+## [[RNN]]
+
+## [[NLP]]
+
